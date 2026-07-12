@@ -1,0 +1,7 @@
+backend/.venv/
+backend/.env
+backend/data/vectorstore/*.index
+backend/data/vectorstore/*.json
+__pycache__/
+*.pyc
+.DS_Store
